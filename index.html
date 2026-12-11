@@ -77,6 +77,16 @@
 #fg-assessment .fg-legend .fg-raw{color:var(--fg-muted);font-size:.85em;min-width:58px;text-align:right}
 #fg-assessment .fg-card{background:var(--fg-bg);border:1px solid var(--fg-line);border-left:5px solid var(--fg-accent);border-radius:10px;padding:16px 18px}
 #fg-assessment .fg-card p{margin:6px 0 0}
+#fg-assessment .fg-card+.fg-card{margin-top:14px}
+#fg-assessment .fg-card .fg-label{font-size:.78em;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--fg-muted);margin:0 0 4px}
+#fg-assessment .fg-card .fg-arch{font-style:italic}
+#fg-assessment h3.fg-subhead{margin:0 0 8px}
+#fg-assessment table.fg-scores{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:.92em}
+#fg-assessment .fg-scores th,#fg-assessment .fg-scores td{padding:8px 6px;border-bottom:1px solid var(--fg-line);text-align:left;vertical-align:middle}
+#fg-assessment .fg-scores th{font-size:.82em;font-weight:600;color:var(--fg-muted)}
+#fg-assessment .fg-scores th:nth-child(n+3),#fg-assessment .fg-scores td:nth-child(n+3){text-align:right}
+#fg-assessment .fg-scores td:first-child{font-weight:600;white-space:nowrap}
+#fg-assessment .fg-scores .fg-swatch{display:inline-block;vertical-align:-2px;margin-right:8px}
 #fg-assessment p.fg-credit{margin:24px 0 0;font-size:.78em;color:var(--fg-muted)}
 
 @media (max-width:520px){
@@ -109,7 +119,10 @@
 <div class="fg-results" aria-live="polite">
   <h2>Your Four Gateways</h2>
   <div class="fg-chartwrap"><svg viewBox="0 0 200 200" role="img" aria-label="Pie chart of your gateway results"></svg><ul class="fg-legend"></ul></div>
+  <h3 class="fg-subhead">Your raw scores</h3>
+  <table class="fg-scores"><thead><tr><th>Gateway</th><th>Archetype</th><th>Raw score</th><th>Average per statement</th></tr></thead><tbody></tbody></table>
   <div class="fg-card"></div>
+  <div class="fg-card fg-card-low"></div>
   <button type="button" class="fg-btn fg-secondary fg-retake">Retake the survey</button>
 </div>
 
@@ -174,14 +187,22 @@
   // Each gateway's slice uses its AVERAGE per item, so a gateway with fewer items isn't shortchanged.
   // Edit the "desc" text freely.
   var GATEWAYS=[
-    {key:"advisor",name:"Advisor",color:"#4a6fa5",items:[1,9,14,17,21,24,30,32,37,42,45],
-     desc:"You lead with clarity and perspective: seeing many sides of a situation, weighing options, and offering insight others can use."},
-    {key:"warrior",name:"Warrior",color:"#b5523b",items:[2,7,10,12,15,20,22,26,28,36,41,46],
-     desc:"You lead with commitment and action: holding boundaries, keeping your word, and getting things done, even under pressure."},
-    {key:"connector",name:"Connector",color:"#d9a441",items:[5,6,8,11,13,27,33,35,38,40,43,47],
-     desc:"You lead with presence and feeling: attuned to your body and emotions, open to beauty, and at ease being with others in the moment."},
-    {key:"conductor",name:"Conductor",color:"#5e8c6a",items:[3,4,16,18,23,25,29,31,34,39,44,48],
-     desc:"You lead with vision and generosity: seeing the whole picture, empowering others, and celebrating growth and success, yours and theirs."}
+    {key:"advisor",name:"Advisor",archetype:"Magician",color:"#4a6fa5",items:[1,9,14,17,21,24,30,32,37,42,45],
+     desc:"You lead with clarity and perspective: seeing many sides of a situation, weighing options, and offering insight others can use.",
+     arch:"The Magician is the archetype of knowing and transformation. It steps back, observes, and sees the patterns beneath the surface. It holds specialised knowledge, can contain strong energies without being swept away by them, and uses insight to guide change, for itself and for others.",
+     low:"A lower Magician score can mean it is harder to step back and reflect before acting, to trust your own understanding, or to see through confusion. Growth here might look like making time for quiet observation, learning something in depth, and asking, “What is really going on here?”"},
+    {key:"warrior",name:"Warrior",archetype:"Warrior",color:"#b5523b",items:[2,7,10,12,15,20,22,26,28,36,41,46],
+     desc:"You lead with commitment and action: holding boundaries, keeping your word, and getting things done, even under pressure.",
+     arch:"The Warrior is the archetype of disciplined, focused action in service of something larger than oneself. It is clear, decisive, and loyal to a cause, holds firm boundaries, and acts with courage and self-control rather than out of anger or a need to dominate.",
+     low:"A lower Warrior score can mean it is harder to hold boundaries, say “no”, follow through, or stay decisive under pressure. Growth here might look like committing to small, clear goals, practising a clean “no”, and acting even when it feels uncomfortable."},
+    {key:"connector",name:"Connector",archetype:"Lover",color:"#d9a441",items:[5,6,8,11,13,27,33,35,38,40,43,47],
+     desc:"You lead with presence and feeling: attuned to your body and emotions, open to beauty, and at ease being with others in the moment.",
+     arch:"The Lover is the archetype of aliveness, feeling, and connection. It is at home in the body and the senses, appreciates beauty, feels deeply, and experiences a sense of connection with people and with the world around it. It brings warmth, empathy, and passion to life.",
+     low:"A lower Lover score can mean you feel somewhat cut off from your body, your emotions, pleasure, or closeness with others, perhaps living mostly “in your head” or in duty. Growth here might look like slowing down, noticing your senses and feelings, and making space for play, beauty, and intimacy."},
+    {key:"conductor",name:"Conductor",archetype:"King / Sovereign",color:"#5e8c6a",items:[3,4,16,18,23,25,29,31,34,39,44,48],
+     desc:"You lead with vision and generosity: seeing the whole picture, empowering others, and celebrating growth and success, yours and theirs.",
+     arch:"The King (or Sovereign) is the archetype of centred, generous leadership. It brings order and stability, holds a vision for the whole, and blesses others: seeing their worth, affirming their growth, and creating the conditions in which people and projects can flourish.",
+     low:"A lower Sovereign score can mean it is harder to claim your own authority, hold a vision, or recognise and bless others (and yourself). Growth here might look like naming what you want to create, taking responsibility for the bigger picture, and generously acknowledging others’ contributions."}
   ];
 
   var LABELS=["Almost never","Occasionally","Half the time","Often","Almost always"];
@@ -218,8 +239,14 @@
 
     var res=GATEWAYS.map(function(g){var t=0;g.items.forEach(function(n){t+=a[n];});return {g:g,total:t,max:g.items.length*4,avg:t/g.items.length};});
     var sum=res.reduce(function(s,r){return s+r.avg;},0);
-    var svg=root.querySelector('.fg-results svg'), legend=root.querySelector('.fg-legend'), card=root.querySelector('.fg-card');
-    svg.innerHTML=''; legend.innerHTML='';
+    var svg=root.querySelector('.fg-results svg'), legend=root.querySelector('.fg-legend'), card=root.querySelector('.fg-card'), lowCard=root.querySelector('.fg-card-low');
+    var tbody=root.querySelector('.fg-scores tbody');
+    svg.innerHTML=''; legend.innerHTML=''; tbody.innerHTML=''; lowCard.innerHTML=''; lowCard.style.display='none';
+    res.slice().sort(function(x,y){return y.avg-x.avg;}).forEach(function(r){
+      var tr=document.createElement('tr');
+      tr.innerHTML='<td><span class="fg-swatch" style="background:'+r.g.color+'"></span>'+r.g.name+'</td><td>'+r.g.archetype+'</td><td>'+r.total+' / '+r.max+'</td><td>'+r.avg.toFixed(2)+' / 4</td>';
+      tbody.appendChild(tr);
+    });
 
     if(sum===0){
       svg.innerHTML='<circle cx="100" cy="100" r="90" fill="#e3e0d8"/>';
@@ -242,15 +269,27 @@
       });
       res.slice().sort(function(x,y){return y.pct-x.pct;}).forEach(function(r){
         var li=document.createElement('li');
-        li.innerHTML='<span class="fg-swatch" style="background:'+r.g.color+'"></span><span class="fg-name">'+r.g.name+'</span><span class="fg-pct">'+Math.round(r.pct*100)+'%</span><span class="fg-raw">'+r.total+' / '+r.max+'</span>';
+        li.innerHTML='<span class="fg-swatch" style="background:'+r.g.color+'"></span><span class="fg-name">'+r.g.name+'</span><span class="fg-pct">'+Math.round(r.pct*100)+'%</span>';
         legend.appendChild(li);
       });
       var top=res.reduce(function(b,r){return r.avg>b.avg?r:b;});
       var ties=res.filter(function(r){return Math.abs(r.avg-top.avg)<1e-9;});
       card.style.borderLeftColor=top.g.color;
-      card.innerHTML=ties.length>1
-        ? '<h3>Your strongest gateways: '+ties.map(function(r){return r.g.name;}).join(' and ')+'</h3>'+ties.map(function(r){return '<p>'+r.g.desc+'</p>';}).join('')
-        : '<h3>Your strongest gateway: '+top.g.name+'</h3><p>'+top.g.desc+'</p>';
+      function full(r){return '<p><b>'+label(r)+':</b> '+r.g.desc+'</p><p class="fg-arch">'+r.g.arch+'</p>';}
+      function label(r){return r.g.name===r.g.archetype?r.g.name:r.g.name+' ('+r.g.archetype+')';}
+      function names(list){return list.map(label).join(' and ');}
+      card.innerHTML='<p class="fg-label">Highest score</p>'+(ties.length>1
+        ? '<h3>Your strongest gateways: '+names(ties)+'</h3>'+ties.map(full).join('')
+        : '<h3>Your strongest gateway: '+names(ties)+'</h3>'+full(top));
+
+      var bottom=res.reduce(function(b,r){return r.avg<b.avg?r:b;});
+      var lows=res.filter(function(r){return Math.abs(r.avg-bottom.avg)<1e-9;});
+      if(lows.length<res.length){
+        lowCard.style.borderLeftColor=bottom.g.color;
+        lowCard.innerHTML='<p class="fg-label">Lowest score</p><h3>Your growth edge'+(lows.length>1?'s':'')+': '+names(lows)+'</h3>'
+          +lows.map(function(r){return '<p class="fg-arch">'+r.g.arch+'</p><p>'+r.g.low+'</p>';}).join('');
+        lowCard.style.display='block';
+      }
     }
     form.style.display='none';
     var out=root.querySelector('.fg-results'); out.style.display='block'; out.scrollIntoView({behavior:'smooth',block:'start'});
