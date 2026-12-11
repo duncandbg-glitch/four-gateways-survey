@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4 Gateways Coaching Self-Reflection Survey</title>
+<style>
+  html,body{margin:0;padding:0}
+  body{background:#f3f1ec;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;padding:clamp(0px,3vw,32px) 0}
+</style>
+</head>
+<body>
+<!-- Four Gateways Self-Reflection Survey — paste this whole block into a Squarespace Code Block (HTML mode) -->
+<div id="fg-assessment">
+<style>
+/* Self-contained styles, hardened against Squarespace theme CSS (headings, buttons, labels, lists). */
+#fg-assessment{box-sizing:border-box;--fg-ink:#2a2a28;--fg-muted:#6b6a64;--fg-line:#e3e0d8;--fg-bg:#faf8f3;--fg-accent:#3d5a4c;--fg-card:#ffffff;
+  position:relative;width:100%;max-width:760px;margin:0 auto;padding:clamp(18px,4vw,40px);
+  background:var(--fg-card);color:var(--fg-ink);border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,.06),0 8px 28px rgba(0,0,0,.06);
+  font-family:inherit;font-size:16px;line-height:1.55;text-align:left;letter-spacing:normal;-webkit-text-size-adjust:100%}
+#fg-assessment *,#fg-assessment *::before,#fg-assessment *::after{box-sizing:border-box}
+#fg-assessment h2,#fg-assessment h3,#fg-assessment p,#fg-assessment ul,#fg-assessment li,#fg-assessment label,#fg-assessment button{
+  font-family:inherit;color:inherit;letter-spacing:normal;text-transform:none;text-align:left;text-shadow:none}
+#fg-assessment h2{font-size:clamp(1.35em,3.2vw,1.75em);line-height:1.2;font-weight:700;margin:0 0 10px;padding:0}
+#fg-assessment h3{font-size:1.15em;line-height:1.3;font-weight:700;margin:0 0 6px;padding:0}
+#fg-assessment p{font-size:1em;line-height:1.55;margin:0 0 8px;padding:0}
+#fg-assessment ul{list-style:none;margin:0;padding:0}
+#fg-assessment li{margin:0;padding-left:0;list-style:none}
+#fg-assessment li::before,#fg-assessment li::marker{content:none;display:none}
+#fg-assessment,#fg-assessment [id],#fg-assessment .fg-results{scroll-margin-top:140px}
+
+#fg-assessment .fg-intro{background:var(--fg-bg);border:1px solid var(--fg-line);border-radius:12px;padding:clamp(16px,3vw,24px);margin-bottom:20px}
+#fg-assessment .fg-intro p:last-of-type{margin-bottom:0}
+#fg-assessment .fg-scale{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:.88em;color:var(--fg-muted)}
+#fg-assessment .fg-scale b{color:var(--fg-ink)}
+
+#fg-assessment .fg-item{padding:16px 0;border-bottom:1px solid var(--fg-line)}
+#fg-assessment .fg-item:last-child{border-bottom:0}
+#fg-assessment .fg-item.fg-missing{background:#fdf1ee;border-radius:10px;padding:16px 12px;border-bottom-color:transparent}
+#fg-assessment .fg-q{margin:0 0 10px;font-weight:500}
+#fg-assessment .fg-q .fg-n{color:var(--fg-muted);margin-right:6px;font-weight:400}
+#fg-assessment .fg-opts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+#fg-assessment .fg-opts input{position:absolute;width:1px;height:1px;opacity:0;margin:0;pointer-events:none}
+#fg-assessment .fg-opts label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;margin:0;min-height:56px;padding:6px 2px;
+  border:1px solid var(--fg-line);border-radius:10px;background:#fff;color:var(--fg-muted);cursor:pointer;
+  font-size:.72em;font-weight:400;line-height:1.15;text-align:center;user-select:none;-webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s}
+#fg-assessment .fg-opts label strong{font-size:1.5em;line-height:1.1;color:var(--fg-ink);font-weight:700}
+#fg-assessment .fg-opts label:hover{border-color:var(--fg-accent)}
+#fg-assessment .fg-opts input:checked+label{background:var(--fg-accent);border-color:var(--fg-accent);color:#fff}
+#fg-assessment .fg-opts input:checked+label strong{color:#fff}
+#fg-assessment .fg-opts input:focus-visible+label{outline:2px solid var(--fg-accent);outline-offset:2px}
+
+/* Progress + submit stick to the bottom of the screen (avoids Squarespace's fixed header). */
+#fg-assessment .fg-footer{position:sticky;bottom:0;z-index:5;margin:8px calc(-1*clamp(18px,4vw,40px)) 0;padding:12px clamp(18px,4vw,40px);
+  background:rgba(255,255,255,.96);border-top:1px solid var(--fg-line);border-radius:0 0 16px 16px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+#fg-assessment .fg-progress{flex:1 1 180px}
+#fg-assessment .fg-bar{height:6px;background:var(--fg-line);border-radius:3px;overflow:hidden}
+#fg-assessment .fg-bar span{display:block;height:100%;width:0;background:var(--fg-accent);transition:width .2s}
+#fg-assessment .fg-count{font-size:.82em;color:var(--fg-muted);margin-top:4px}
+#fg-assessment .fg-msg{flex-basis:100%;color:#b5523b;font-size:.9em}
+#fg-assessment .fg-msg:empty{display:none}
+
+#fg-assessment button.fg-btn{-webkit-appearance:none;appearance:none;display:inline-flex;align-items:center;justify-content:center;width:auto;height:auto;min-height:0;
+  margin:0;padding:13px 26px;border:1px solid var(--fg-accent);border-radius:999px;background:var(--fg-accent);color:#fff;
+  font-family:inherit;font-size:1em;font-weight:600;line-height:1.2;letter-spacing:normal;text-transform:none;text-decoration:none;box-shadow:none;cursor:pointer;transition:opacity .15s}
+#fg-assessment button.fg-btn:hover{opacity:.88}
+#fg-assessment button.fg-btn.fg-secondary{background:transparent;color:var(--fg-accent);margin-top:20px}
+
+#fg-assessment .fg-results{display:none}
+#fg-assessment .fg-chartwrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:28px;margin:18px 0 22px}
+#fg-assessment .fg-chartwrap svg{display:block;width:240px;max-width:70vw;height:auto;flex:0 0 auto;overflow:visible}
+#fg-assessment .fg-legend{flex:1 1 240px;min-width:0}
+#fg-assessment .fg-legend li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--fg-line)}
+#fg-assessment .fg-swatch{width:14px;height:14px;border-radius:3px;flex:0 0 auto}
+#fg-assessment .fg-legend .fg-name{flex:1;font-weight:600}
+#fg-assessment .fg-legend .fg-pct{font-weight:700}
+#fg-assessment .fg-legend .fg-raw{color:var(--fg-muted);font-size:.85em;min-width:58px;text-align:right}
+#fg-assessment .fg-card{background:var(--fg-bg);border:1px solid var(--fg-line);border-left:5px solid var(--fg-accent);border-radius:10px;padding:16px 18px}
+#fg-assessment .fg-card p{margin:6px 0 0}
+#fg-assessment p.fg-credit{margin:24px 0 0;font-size:.78em;color:var(--fg-muted)}
+
+@media (max-width:520px){
+  #fg-assessment{font-size:15px;border-radius:12px}
+  #fg-assessment .fg-opts{gap:4px}
+  #fg-assessment .fg-opts label{font-size:.6em;min-height:54px;padding:6px 1px}
+  #fg-assessment .fg-footer{border-radius:0 0 12px 12px}
+  #fg-assessment .fg-footer{gap:12px;padding-top:10px;padding-bottom:10px}
+  #fg-assessment .fg-progress{flex:1 1 100px}
+  #fg-assessment button.fg-btn{padding:11px 18px;font-size:.95em}
+}
+</style>
+
+<div class="fg-intro">
+  <h2>4 Gateways Coaching Self-Reflection Survey</h2>
+  <p>This self-reflection tool gives a quick assessment of your personal leadership style. It can help you choose directions for personal development and offer creative options when coaching others.</p>
+  <p>For the best results, answer quickly and spontaneously. First thought, best thought.</p>
+  <div class="fg-scale"><span><b>0</b> Almost never</span><span><b>1</b> Occasionally</span><span><b>2</b> Half the time</span><span><b>3</b> Often</span><span><b>4</b> Almost always</span></div>
+</div>
+
+<form class="fg-form" novalidate>
+  <div class="fg-items"></div>
+  <div class="fg-footer">
+    <div class="fg-progress"><div class="fg-bar"><span></span></div><div class="fg-count"></div></div>
+    <button type="submit" class="fg-btn">See my results</button>
+    <div class="fg-msg" role="status"></div>
+  </div>
+</form>
+
+<div class="fg-results" aria-live="polite">
+  <h2>Your Four Gateways</h2>
+  <div class="fg-chartwrap"><svg viewBox="0 0 200 200" role="img" aria-label="Pie chart of your gateway results"></svg><ul class="fg-legend"></ul></div>
+  <div class="fg-card"></div>
+  <button type="button" class="fg-btn fg-secondary fg-retake">Retake the survey</button>
+</div>
+
+<p class="fg-credit">© Tom Daly, PhD, 2013. Used with permission.</p>
+
+<script>
+(function(){
+  var root=document.getElementById('fg-assessment'); if(!root) return;
+
+  var ITEMS=[
+    "I am good at assessing options and offering helpful suggestions.",
+    "I use my anger to set healthy boundaries.",
+    "I arrange my life for interdependence with others, rather than independence and dependence.",
+    "I enjoy motivating and empowering others.",
+    "I give attention and care to my body’s rhythms.",
+    "I instinctively stop when I have had enough food, drink, pleasure, exercise, work.",
+    "I work easily with people who are less competent and assertive than I.",
+    "I appreciate beauty without having to understand or analyze it.",
+    "I view situations and people as unique and multifaceted, appreciating details and subtleties.",
+    "I know how to use my power to be of service to others.",
+    "I can handle intense emotions in myself and others and remain present.",
+    "I accept responsibility and get the job done.",
+    "I balance caring for my own well-being and the well-being of others.",
+    "I like to engage in intense intellectual inquiry.",
+    "I respect authority.",
+    "I take healthy pride in my own growth and success.",
+    "I can hold differing points of view without making premature judgments.",
+    "I give and receive praise and recognition with ease.",
+    "I can adapt my communication so that others will understand.",
+    "I get things done on time and don’t procrastinate.",
+    "I understand a situation from many points of view.",
+    "I know when to say “Yes” and when to say “No”.",
+    "Working in projects, I see the whole picture, and support all who contribute.",
+    "I easily detect confusion and misleading directions.",
+    "I have the confidence to take the opportunities that come my way.",
+    "Even under pressure I make sound decisions and take action.",
+    "I am open to new relationships and enjoy connecting to others at a personal level.",
+    "When I give my word, you can count on it.",
+    "I am pleased with the outcome of most of my efforts.",
+    "When I use humor to make my point, I bring joy and ease to others.",
+    "I am able to ask clearly for what I want.",
+    "I generally believe I am as smart as the next person.",
+    "I am comfortable with my feelings and can express myself emotionally without being ashamed.",
+    "I have visions for how things might evolve.",
+    "I enjoy colorful and unique expressions, my own and others’.",
+    "I can cut my losses and move on to the next project or relationship without dwelling on the past.",
+    "I can hold and process many dimensions of data at the same time.",
+    "It is easy for me to be alone.",
+    "I am comfortable entrusting responsibility to others.",
+    "I love to have a day free to just do as I please.",
+    "I have a strong sense of loyalty and duty.",
+    "I am not easily fooled.",
+    "I know my emotions belong to me and have no fear of exploring them.",
+    "I sense my place in the scheme of things both greater and smaller.",
+    "It is easy for me to generate lots of options.",
+    "I believe conflict is valuable and can be used in healthy ways.",
+    "I enjoy just being in the moment with others.",
+    "I let others know that I appreciate their growth and success."
+  ];
+
+  // Scoring key (item numbers). Note: item 19 is not listed in the scoring sheet, so it is not scored.
+  // Each gateway's slice uses its AVERAGE per item, so a gateway with fewer items isn't shortchanged.
+  // Edit the "desc" text freely.
+  var GATEWAYS=[
+    {key:"advisor",name:"Advisor",color:"#4a6fa5",items:[1,9,14,17,21,24,30,32,37,42,45],
+     desc:"You lead with clarity and perspective: seeing many sides of a situation, weighing options, and offering insight others can use."},
+    {key:"warrior",name:"Warrior",color:"#b5523b",items:[2,7,10,12,15,20,22,26,28,36,41,46],
+     desc:"You lead with commitment and action: holding boundaries, keeping your word, and getting things done, even under pressure."},
+    {key:"connector",name:"Connector",color:"#d9a441",items:[5,6,8,11,13,27,33,35,38,40,43,47],
+     desc:"You lead with presence and feeling: attuned to your body and emotions, open to beauty, and at ease being with others in the moment."},
+    {key:"conductor",name:"Conductor",color:"#5e8c6a",items:[3,4,16,18,23,25,29,31,34,39,44,48],
+     desc:"You lead with vision and generosity: seeing the whole picture, empowering others, and celebrating growth and success, yours and theirs."}
+  ];
+
+  var LABELS=["Almost never","Occasionally","Half the time","Often","Almost always"];
+  var form=root.querySelector('.fg-form'), list=root.querySelector('.fg-items');
+  var uid='fg'+Math.random().toString(36).slice(2,7);
+
+  ITEMS.forEach(function(text,i){
+    var n=i+1, d=document.createElement('div'); d.className='fg-item'; d.id=uid+'-item-'+n;
+    var html='<p class="fg-q"><span class="fg-n">'+n+'.</span>'+text+'</p><div class="fg-opts" role="radiogroup" aria-label="Statement '+n+'">';
+    for(var v=0;v<=4;v++){
+      var id=uid+'-'+n+'-'+v;
+      html+='<input type="radio" name="'+uid+'-q'+n+'" id="'+id+'" value="'+v+'"><label for="'+id+'"><strong>'+v+'</strong>'+LABELS[v]+'</label>';
+    }
+    d.innerHTML=html+'</div>'; list.appendChild(d);
+  });
+
+  var bar=root.querySelector('.fg-bar span'), count=root.querySelector('.fg-count'), msg=root.querySelector('.fg-msg');
+  function answers(){var a={};ITEMS.forEach(function(_,i){var c=form.querySelector('input[name="'+uid+'-q'+(i+1)+'"]:checked');if(c)a[i+1]=+c.value;});return a;}
+  function progress(){var done=Object.keys(answers()).length;bar.style.width=(done/ITEMS.length*100)+'%';count.textContent=done+' of '+ITEMS.length+' answered';}
+  form.addEventListener('change',function(e){progress();var it=e.target.closest('.fg-item');if(it)it.classList.remove('fg-missing');});
+  progress();
+
+  function slice(cx,cy,r,a0,a1){
+    var x0=cx+r*Math.sin(a0),y0=cy-r*Math.cos(a0),x1=cx+r*Math.sin(a1),y1=cy-r*Math.cos(a1);
+    return 'M'+cx+' '+cy+' L'+x0.toFixed(2)+' '+y0.toFixed(2)+' A'+r+' '+r+' 0 '+((a1-a0)>Math.PI?1:0)+' 1 '+x1.toFixed(2)+' '+y1.toFixed(2)+' Z';
+  }
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var a=answers(), missing=[];
+    ITEMS.forEach(function(_,i){var el=document.getElementById(uid+'-item-'+(i+1));if(a[i+1]===undefined){missing.push(i+1);el.classList.add('fg-missing');}});
+    if(missing.length){msg.textContent='Please answer '+(missing.length===1?'statement ':'statements ')+missing.join(', ')+'.';document.getElementById(uid+'-item-'+missing[0]).scrollIntoView({behavior:'smooth',block:'center'});return;}
+    msg.textContent='';
+
+    var res=GATEWAYS.map(function(g){var t=0;g.items.forEach(function(n){t+=a[n];});return {g:g,total:t,max:g.items.length*4,avg:t/g.items.length};});
+    var sum=res.reduce(function(s,r){return s+r.avg;},0);
+    var svg=root.querySelector('.fg-results svg'), legend=root.querySelector('.fg-legend'), card=root.querySelector('.fg-card');
+    svg.innerHTML=''; legend.innerHTML='';
+
+    if(sum===0){
+      svg.innerHTML='<circle cx="100" cy="100" r="90" fill="#e3e0d8"/>';
+      card.style.borderLeftColor='#6b6a64';
+      card.innerHTML='<h3>No results to chart yet</h3><p>Every statement was rated 0. Try retaking the survey and answering with your first instinct.</p>';
+    } else {
+      var start=0;
+      res.forEach(function(r){
+        r.pct=r.avg/sum; var end=start+r.pct*2*Math.PI;
+        var el=document.createElementNS('http://www.w3.org/2000/svg',r.pct>=0.9999?'circle':'path');
+        if(r.pct>=0.9999){el.setAttribute('cx',100);el.setAttribute('cy',100);el.setAttribute('r',90);} else if(r.pct>0){el.setAttribute('d',slice(100,100,90,start,end));}
+        el.setAttribute('fill',r.g.color);el.setAttribute('stroke','#fff');el.setAttribute('stroke-width','2');
+        var t=document.createElementNS('http://www.w3.org/2000/svg','title');t.textContent=r.g.name+': '+Math.round(r.pct*100)+'%';el.appendChild(t);
+        if(r.pct>0) svg.appendChild(el);
+        if(r.pct>=0.06){var mid=(start+end)/2,tx=document.createElementNS('http://www.w3.org/2000/svg','text');
+          tx.setAttribute('x',(100+58*Math.sin(mid)).toFixed(1));tx.setAttribute('y',(100-58*Math.cos(mid)+5).toFixed(1));
+          tx.setAttribute('text-anchor','middle');tx.setAttribute('fill','#fff');tx.setAttribute('font-size','14');tx.setAttribute('font-weight','700');
+          tx.textContent=Math.round(r.pct*100)+'%';svg.appendChild(tx);}
+        start=end;
+      });
+      res.slice().sort(function(x,y){return y.pct-x.pct;}).forEach(function(r){
+        var li=document.createElement('li');
+        li.innerHTML='<span class="fg-swatch" style="background:'+r.g.color+'"></span><span class="fg-name">'+r.g.name+'</span><span class="fg-pct">'+Math.round(r.pct*100)+'%</span><span class="fg-raw">'+r.total+' / '+r.max+'</span>';
+        legend.appendChild(li);
+      });
+      var top=res.reduce(function(b,r){return r.avg>b.avg?r:b;});
+      var ties=res.filter(function(r){return Math.abs(r.avg-top.avg)<1e-9;});
+      card.style.borderLeftColor=top.g.color;
+      card.innerHTML=ties.length>1
+        ? '<h3>Your strongest gateways: '+ties.map(function(r){return r.g.name;}).join(' and ')+'</h3>'+ties.map(function(r){return '<p>'+r.g.desc+'</p>';}).join('')
+        : '<h3>Your strongest gateway: '+top.g.name+'</h3><p>'+top.g.desc+'</p>';
+    }
+    form.style.display='none';
+    var out=root.querySelector('.fg-results'); out.style.display='block'; out.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+
+  root.querySelector('.fg-retake').addEventListener('click',function(){
+    form.reset(); root.querySelectorAll('.fg-missing').forEach(function(el){el.classList.remove('fg-missing');});
+    root.querySelector('.fg-results').style.display='none'; form.style.display='block'; progress();
+    root.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+})();
+</script>
+</div>
+</body>
+</html>
